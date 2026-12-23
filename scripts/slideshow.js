@@ -106,6 +106,6 @@ export async function slideshowMain(imageCount) {
     }
 }
 export function main() {
-    slideshowMain(8);
+    slideshowMain(9);
 }
 //# sourceMappingURL=slideshow.js.map

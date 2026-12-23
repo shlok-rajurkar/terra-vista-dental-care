@@ -136,5 +136,5 @@ export async function slideshowMain(imageCount: number): Promise<void> {
 }
 
 export function main(): void {
-    slideshowMain(8);
+    slideshowMain(9);
 }
