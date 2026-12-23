@@ -1150,6 +1150,12 @@ div.services-content-item:nth-of-type(even) {
     border: 1px solid rgb(124, 124, 124);
 }
 
+.specials img.valpak-offer {
+    width: 60vw;
+    max-width: 60vw;
+    height: auto;
+}
+
 .horizontal-stack.specials {
     padding: 80px 50px;
     box-shadow: 0 0 .55rem grey;
