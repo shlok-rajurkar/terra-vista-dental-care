@@ -719,6 +719,13 @@ ul {
     margin: 10px;
 }
 
+.holiday-hours {
+    color: #c62828;
+    font-size: 1.25rem;
+    text-align: center;
+    margin: 10px 20px;
+}
+
 @media (min-width: 769px) {
     .home.heading {
         margin-top: 80px;
